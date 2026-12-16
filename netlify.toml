@@ -1,0 +1,4 @@
+# The Formspree form ID is a public identifier: the browser must send it to
+# formspree.io with every submission, so it is expected in the client bundle.
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "VITE_FORMSPREE_ID"
