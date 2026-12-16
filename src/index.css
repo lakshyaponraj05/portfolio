@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --background: 215 28% 7%;
+    --foreground: 210 17% 82%;
+
+    --card: 215 25% 9%;
+    --card-foreground: 210 17% 82%;
+
+    --popover: 215 25% 9%;
+    --popover-foreground: 210 17% 82%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 215 20% 14%;
+    --secondary-foreground: 210 17% 82%;
+
+    --muted: 215 20% 14%;
+    --muted-foreground: 215 12% 50%;
+
+    --accent: 215 20% 14%;
+    --accent-foreground: 210 17% 82%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 20% 18%;
+    --input: 215 20% 18%;
+    --ring: 215 20% 30%;
+
+    --radius: 0.75rem;
+
+    --terminal-bg: 215 28% 7%;
+    --terminal-header: 215 25% 11%;
+    --terminal-green: 142 71% 55%;
+    --terminal-yellow: 48 96% 53%;
+    --terminal-red: 0 84% 60%;
+    --terminal-blue: 210 100% 66%;
+    --terminal-cyan: 187 80% 55%;
+    --terminal-magenta: 300 60% 65%;
+    --terminal-prompt: 142 71% 55%;
+    --terminal-cursor: 142 71% 55%;
+    --terminal-muted: 215 12% 42%;
+    --terminal-accent: 48 96% 53%;
+
+    --sidebar-background: 215 25% 9%;
+    --sidebar-foreground: 210 17% 82%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 215 20% 14%;
+    --sidebar-accent-foreground: 210 17% 82%;
+    --sidebar-border: 215 20% 18%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  [data-theme="dracula"] {
+    --background: 231 15% 18%;
+    --foreground: 60 30% 96%;
+    --card: 231 15% 15%;
+    --card-foreground: 60 30% 96%;
+    --popover: 231 15% 15%;
+    --popover-foreground: 60 30% 96%;
+    --primary: 326 100% 74%;
+    --primary-foreground: 231 15% 18%;
+    --secondary: 231 15% 22%;
+    --secondary-foreground: 60 30% 96%;
+    --muted: 231 15% 22%;
+    --muted-foreground: 231 15% 60%;
+    --accent: 231 15% 22%;
+    --accent-foreground: 60 30% 96%;
+    --destructive: 0 100% 67%;
+    --destructive-foreground: 60 30% 96%;
+    --border: 231 15% 25%;
+    --input: 231 15% 25%;
+    --ring: 326 100% 74%;
+
+    --terminal-bg: 231 15% 18%;
+    --terminal-header: 231 15% 15%;
+    --terminal-green: 135 94% 65%;
+    --terminal-yellow: 65 92% 76%;
+    --terminal-red: 0 100% 67%;
+    --terminal-blue: 226 100% 74%;
+    --terminal-cyan: 191 97% 77%;
+    --terminal-magenta: 326 100% 74%;
+    --terminal-prompt: 326 100% 74%;
+    --terminal-cursor: 326 100% 74%;
+    --terminal-muted: 231 15% 60%;
+    --terminal-accent: 191 97% 77%;
+  }
+
+  [data-theme="hacker"] {
+    --background: 0 0% 0%;
+    --foreground: 120 100% 50%;
+    --card: 0 0% 5%;
+    --card-foreground: 120 100% 50%;
+    --popover: 0 0% 5%;
+    --popover-foreground: 120 100% 50%;
+    --primary: 120 100% 50%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 120 100% 10%;
+    --secondary-foreground: 120 100% 50%;
+    --muted: 120 100% 10%;
+    --muted-foreground: 120 80% 30%;
+    --accent: 120 100% 10%;
+    --accent-foreground: 120 100% 50%;
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 120 100% 50%;
+    --border: 120 100% 20%;
+    --input: 120 100% 20%;
+    --ring: 120 100% 50%;
+
+    --terminal-bg: 0 0% 0%;
+    --terminal-header: 0 0% 3%;
+    --terminal-green: 120 100% 50%;
+    --terminal-yellow: 120 100% 50%;
+    --terminal-red: 0 100% 50%;
+    --terminal-blue: 120 100% 50%;
+    --terminal-cyan: 120 100% 50%;
+    --terminal-magenta: 120 100% 50%;
+    --terminal-prompt: 120 100% 50%;
+    --terminal-cursor: 120 100% 50%;
+    --terminal-muted: 120 80% 30%;
+    --terminal-accent: 120 100% 50%;
+  }
+
+  [data-theme="light"] {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 98%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 10% 3.9%;
+
+    --terminal-bg: 0 0% 96%;
+    --terminal-header: 0 0% 90%;
+    --terminal-green: 142 71% 35%;
+    --terminal-yellow: 30 100% 40%;
+    --terminal-red: 0 84% 45%;
+    --terminal-blue: 210 100% 40%;
+    --terminal-cyan: 187 80% 35%;
+    --terminal-magenta: 300 60% 45%;
+    --terminal-prompt: 240 10% 30%;
+    --terminal-cursor: 240 10% 3.9%;
+    --terminal-muted: 240 3.8% 60%;
+    --terminal-accent: 240 10% 30%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply text-[14px] sm:text-[16px];
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes glow {
+
+  0%,
+  100% {
+    text-shadow: 0 0 4px hsl(142 71% 55% / 0.3);
+  }
+
+  50% {
+    text-shadow: 0 0 10px hsl(142 71% 55% / 0.5);
+  }
+}
+
+.terminal-cursor {
+  animation: blink 1s step-end infinite;
+}
+
+.terminal-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes flicker-in {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+    filter: brightness(2) blur(1px);
+  }
+
+  30% {
+    opacity: 0.7;
+    filter: brightness(1.5) blur(0.5px);
+  }
+
+  50% {
+    opacity: 0.4;
+    filter: brightness(1.8);
+  }
+
+  70% {
+    opacity: 0.9;
+    filter: brightness(1.2);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: brightness(1) blur(0);
+  }
+}
+
+@keyframes scanline {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 0 100%;
+  }
+}
+
+.terminal-flicker {
+  animation: flicker-in 0.5s ease-out forwards;
+}
+
+.terminal-scanline::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg,
+      transparent,
+      transparent 2px,
+      hsl(142 71% 55% / 0.015) 2px,
+      hsl(142 71% 55% / 0.015) 4px);
+  z-index: 1;
+}
+
+/* Custom Scrollbar for Terminal Theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+  border-left: 1px solid hsl(var(--border));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--terminal-green) / 0.3);
+  border: 1px solid hsl(var(--terminal-green) / 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--terminal-green) / 0.5);
+}
+
+::-webkit-scrollbar-corner {
+  background: hsl(var(--background));
+}
